@@ -71,4 +71,4 @@ dL/dX      = full-convolution( dL/dY , rot180(W) )
 ## 07 — Code
 
 - Repository: [github.com/BassamXYZ/cnn-from-zero](https://github.com/BassamXYZ/cnn-from-zero)
-- Run `python gradient_check.py` to verify the backward pass, then `python main.py` to train.
+- Run `python main.py` to train and test.

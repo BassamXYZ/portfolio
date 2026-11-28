@@ -1,31 +1,38 @@
 ---
-title: "CoDoc AI"
+title: "CoDoc AI: Medical Assistant Web App"
 url: "codoc-ai"
-summary: "A machine-learning-backed API for assisting with medical documentation."
-date: "2024-09-01T12:00:00+03:00"
+summary: "A hackathon web app that works as a medical assistant, powered by an AI agent behind a FastAPI backend."
+date: "2025-02-01T12:00:00+03:00"
 featured: false
-order: 11
-role: "Personal project"
-tags: ["Machine learning", "API"]
-stack: ["Python", "Flask", "PyTorch"]
+order: 12
+role: "Hackathon team project, AI agent integration and backend API"
+tags: ["AI agents", "API", "Hackathon"]
+stack: ["Python", "FastAPI", "CrewAI", "Gemini API"]
 github: "https://github.com/BassamXYZ/medai-api"
-demo: "https://codoc.onrender.com/"
 image:
   url: "/images/medai-api.webp"
   alt: "CoDoc AI application screenshot"
 ---
 
-## What it does
+## 01 — Overview
 
-An API that applies a trained model to assist with medical documentation
-tasks, served through a small Flask backend.
+CoDoc AI is a web app that acts as a medical assistant, built by a team for **Hackathon Syria (2025, second edition)**. The user talks to an AI agent through the web interface.
 
-<!--
-  This one is closer to a web/ML-ops project than to your core focus areas --
-  a couple of sentences on the model and what it predicts is enough here; it
-  doesn't need a full case study.
--->
+It is a hackathon prototype, not a medical device, and it does not replace a doctor.
 
-## Stack
+## 02 — My part
 
-Flask backend, PyTorch model, deployed as a small web service.
+- **AI agent integration.** I connected the agent, built with CrewAI on the Gemini API, to the backend.
+- **Backend API.** I built the FastAPI service that the front end calls to reach the agent.
+
+## 03 — Stack
+
+Python, FastAPI, CrewAI, Gemini API. The front end was built by teammates.
+
+## 04 — What I took from it
+
+Wiring an LLM agent into a service means handling slow responses, errors from the model API and a clear request and response format between the front end and the agent.
+
+## 05 — Links
+
+- Code: [github.com/BassamXYZ/medai-api](https://github.com/BassamXYZ/medai-api)
